@@ -63,4 +63,4 @@ Laufzeitgrenzen und architektonische Invarianten turnusmäßig auditiert:
 - **`[INV-PERM-02]` Non-Elevated Execution**: Standardmäßige unprivilegierte Ausführung (`RunAsInvoker`).
 - **`[INV-MEM-06]` In-Memory Zwischenablage**: Zwischenablageinhalte werden ausschließlich flüchtig im Speicher gehalten.
 - **`[INV-RULE-07]` Mutex Single Instance**: Robuster Schutz gegen parallele Schreibkollisionen.
-- **`[INV-SLA-10]` 48h Response SLA**: Verbindliche Zusage für koordinierte Sicherheitsreaktionen.
+- **`[INV-SLA-10]` 48h Response SLA**: Zielvorgabe für koordinierte Sicherheitsreaktionen.

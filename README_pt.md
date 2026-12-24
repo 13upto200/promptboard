@@ -9,7 +9,6 @@
   <img src="https://img.shields.io/badge/version-v1.1.3-blue" alt="Versão v1.1.3">
   <img src="https://img.shields.io/badge/platform-Windows-0078D6?logo=windows&logoColor=white" alt="Plataforma: Windows">
   <img src="https://img.shields.io/badge/built%20with-Python%20%26%20PySide6-3776AB?logo=python&logoColor=white" alt="Desenvolvido com Python e PySide6">
-  <img src="https://img.shields.io/badge/tests-126%2F126%20passing-success" alt="Testes: 126/126 aprovados">
   <img src="https://img.shields.io/badge/ecosystem-file--bricks-blue?logo=github" alt="Ecossistema: file-bricks">
   <img src="https://img.shields.io/badge/umbrella-open--bricks-orange?logo=open-source-initiative" alt="Iniciativa: open-bricks">
   <img src="https://img.shields.io/badge/llms.txt-ready-22c55e?logo=markdown" alt="llms.txt: pronto">
