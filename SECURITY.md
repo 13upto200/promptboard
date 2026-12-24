@@ -1,5 +1,9 @@
 # Sicherheitsrichtlinie / Security Policy
 
+> **Response times:** This is a small open-source project. All response times named in this repository are goals, not commitments.
+>
+> **Antwortzeiten:** Dies ist ein kleines Open-Source-Projekt. Alle in diesem Repository genannten Antwortzeiten sind Ziele, keine Zusagen.
+
 ## Supported Versions / Unterstützte Versionen
 
 | Version | Supported / Unterstützt | Status |
@@ -7,7 +11,7 @@
 | `1.1.x` | :white_check_mark: Yes / Ja | Aktive Wartungs- und Sicherheitslinie / Current release line |
 | `1.0.x` | :x: No / Nein | Veraltet; bitte aktualisieren / Superseded; please upgrade |
 
-## Response Commitment & SLA / Reaktionszeit & SLA
+## Response Goal & SLA / Reaktionszeit & SLA
 
 - **Initial Acknowledgment / Erstantwort**: Innerhalb von **48 Stunden** (`[INV-SLA-10]`).
 - **Triage & Reproduction**: Innerhalb von 5 Werktagen.
@@ -40,7 +44,7 @@ Wenn Sie eine Sicherheitslücke finden, melden Sie diese bitte verantwortungsvol
 3. Reichen Sie die Meldung privat ein
 
 Falls Private Vulnerability Reporting im Repository noch nicht aktiviert ist,
-kontaktieren Sie die Maintainer direkt über GitHub oder via `security@file-bricks.org` bzw. `security@open-bricks.org` und veröffentlichen Sie
+kontaktieren Sie die Maintainer direkt über GitHub oder via `kontakt@lukas-geiger-ai.de` und veröffentlichen Sie
 keine Details in einem öffentlichen Issue.
 
 ### Geltungsbereich
@@ -68,7 +72,7 @@ If you find a security vulnerability, please report it responsibly:
 3. Submit the report privately
 
 If private vulnerability reporting is not enabled yet, contact the maintainers
-through GitHub or via `security@file-bricks.org` / `security@open-bricks.org` and do not publish details in a public issue.
+through GitHub or via `kontakt@lukas-geiger-ai.de` and do not publish details in a public issue.
 
 ### Scope
 
